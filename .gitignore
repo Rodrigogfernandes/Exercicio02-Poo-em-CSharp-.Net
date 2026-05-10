@@ -1,0 +1,73 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local History for Visual Studio
+.localhistory/
+
+# Visual Studio generated files
+*.csproj.user
+*.vcxproj.user
+*.vcxproj.filters
+*.vcxproj.user
+*.vbproj.user
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+.nuget/packages/
+*.nuget.props
+*.nuget.targets
+
+# dotnet user secrets
+.user-secrets/
+
+# Test Results
+TestResults/
+
+# IntelliJ
+*.iml
+
+# Mac
+.DS_Store
+
+# vim
+.swp
+.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
